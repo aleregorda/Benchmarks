@@ -1,0 +1,29 @@
+##############################################################################################################################
+################################################# DO NOT MODIFY THIS FILE!!! #################################################
+##############################################################################################################################
+
+name_code=$1
+name_parameters=$2
+name_properties=$3
+name_exec=$4
+name_file_info=$5
+name_file_machine=$6
+mpi_proc=$7
+omp_proc=$8
+options=$9
+
+cp ${name_parameters}.f90 parametri.f90
+cp ${name_properties}.f90 proprieta.f90
+
+export OMP_NUM_THREADS=$omp_proc
+
+make MAIN=$name_code EXEC=$name_exec MACHINE_FILE=$name_file_machine FLAGS="$options"
+
+mpiexec -np $mpi_proc ./$name_exec > $name_file_info
+
+kill $WATCH_PID 2>/dev/null
+
+rm parametri.f90 proprieta.f90 *.log *.o  $name_exec
+
+##############################################################################################################################
+##############################################################################################################################

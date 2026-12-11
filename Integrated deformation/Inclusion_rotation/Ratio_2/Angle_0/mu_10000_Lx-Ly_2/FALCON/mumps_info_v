@@ -1,0 +1,248 @@
+
+Entering DMUMPS 5.7.1 driver with JOB, N, NELT =   6       80802          40000
+      executing #MPI =      4 and #OMP =      1
+
+L D L^T Solver for symmetric positive definite matrices
+Type of parallelism: Working host
+
+ ****** ANALYSIS STEP ********
+
+ WARNING: Largest root node of size       664 not selected for parallel execution
+
+Leaving analysis phase with  ...
+ INFOG(1)                                       =               0
+ INFOG(2)                                       =               0
+ -- (20) Number of entries in factors (estim.)  =         7015331
+ --  (3) Real space for factors    (estimated)  =         7865604
+ --  (4) Integer space for factors (estimated)  =          714109
+ --  (5) Maximum frontal size      (estimated)  =             720
+ --  (6) Number of nodes in the tree            =            4420
+ -- (32) Type of analysis effectively used      =               1
+ --  (7) Ordering option effectively used       =               0
+ ICNTL (6) Maximum transversal option           =               0
+ ICNTL (7) Pivot order option                   =               0
+ ICNTL(12) Ordering symmetric indef. matrices   =               1
+ ICNTL(13) Parallelism/splitting of root node   =               0
+ ICNTL(14) Percentage of memory relaxation      =              50
+ ICNTL(15) Analysis by block effectively used   =               0
+ ICNTL(18) Distributed input matrix (on if >0)  =               0
+ ICNTL(32) Forward elimination during facto.    =               0
+ ICNTL(35) BLR activation                       =               0
+ ICNTL(48) Tree based multithreading (effective)=               0
+ ICNTL(58) Symbolic factorization option        =               2
+ Number of level 2 nodes                        =               4
+ Number of split nodes                          =               0
+ RINFOG(1) Operations during elimination (estim)= 1.385D+09
+
+ MEMORY ESTIMATIONS ... 
+ Estimations with standard Full-Rank (FR) factorization:
+    Maximum estim. space in Mbytes, IC facto.    (INFOG(16)):              44
+    Total space in MBytes, IC factorization      (INFOG(17)):             162
+    Maximum estim. space in Mbytes, OOC facto.   (INFOG(26)):              22
+    Total space in MBytes,  OOC factorization    (INFOG(27)):              79
+
+ Elapsed time in analysis driver=       0.0171
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =               4
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(14) Memory relaxation                =              50
+ INFOG(3) Real space for factors (estimated)=         7865604
+ INFOG(4) Integer space for factors (estim.)=          714109
+ Maximum frontal size (estimated)           =             720
+ Number of nodes in the tree                =            4420
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.0000D+00
+ Average Effective size of S     (based on INFO(39))=              3575884
+ Elapsed time to reformat/distribute matrix =      0.0021
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      1326672
+ Size of async. emission buffer (bytes).. =      2666610
+ Small emission buffer (bytes) .......... =          400
+ ** Memory allocated, max in Mbytes             (INFOG(18)):          52
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):         170
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):          40
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):         127
+
+ Elapsed time for factorization                     =      0.0340
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 1.019D+07
+ ------ (3) Operations in node elimination          = 1.385D+09
+ ICNTL  (8) Scaling effectively used                =               0
+ INFOG  (9) Real space for factors                  =         7866878
+ INFOG (10) Integer space for factors               =          713216
+ INFOG (11) Maximum front size                      =             720
+ INFOG (29) Number of entries in factors            =         7015331
+ INFOG (12) Number of negative pivots               =               0
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 2.574D+00
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 2.574D+00
+ RINFOG(21) Largest pivot in absolute value         = 7.504D+12
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =               0
+
+ Elapsed time in factorization driver               =      0.0362
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =           0
+  --- (21)                                     =           0
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         2
+ ** Space in MBYTES used by this processor for solve      :        37
+ ** Avg. Space in MBYTES per working proc during solve    :        33
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.000400
+ Time in solution step (fwd/bwd)  =       0.004734
+  .. Time in forward (fwd) step   =          0.002300
+  .. Time in backward (bwd) step  =          0.002430
+ Time to gather solution(cent.sol)=       0.000437
+ Time for distributed solution    =       0.000000
+
+ Elapsed time in solve driver=       0.0058
+
+Entering DMUMPS 5.7.1 driver with JOB, N, NELT =   6       80802          40000
+      executing #MPI =      4 and #OMP =      1
+
+L D L^T Solver for symmetric positive definite matrices
+Type of parallelism: Working host
+
+ ****** ANALYSIS STEP ********
+
+ WARNING: Largest root node of size       664 not selected for parallel execution
+
+Leaving analysis phase with  ...
+ INFOG(1)                                       =               0
+ INFOG(2)                                       =               0
+ -- (20) Number of entries in factors (estim.)  =         7015331
+ --  (3) Real space for factors    (estimated)  =         7865604
+ --  (4) Integer space for factors (estimated)  =          714109
+ --  (5) Maximum frontal size      (estimated)  =             720
+ --  (6) Number of nodes in the tree            =            4420
+ -- (32) Type of analysis effectively used      =               1
+ --  (7) Ordering option effectively used       =               0
+ ICNTL (6) Maximum transversal option           =               0
+ ICNTL (7) Pivot order option                   =               0
+ ICNTL(12) Ordering symmetric indef. matrices   =               1
+ ICNTL(13) Parallelism/splitting of root node   =               0
+ ICNTL(14) Percentage of memory relaxation      =              50
+ ICNTL(15) Analysis by block effectively used   =               0
+ ICNTL(18) Distributed input matrix (on if >0)  =               0
+ ICNTL(32) Forward elimination during facto.    =               0
+ ICNTL(35) BLR activation                       =               0
+ ICNTL(48) Tree based multithreading (effective)=               0
+ ICNTL(58) Symbolic factorization option        =               2
+ Number of level 2 nodes                        =               4
+ Number of split nodes                          =               0
+ RINFOG(1) Operations during elimination (estim)= 1.385D+09
+
+ MEMORY ESTIMATIONS ... 
+ Estimations with standard Full-Rank (FR) factorization:
+    Maximum estim. space in Mbytes, IC facto.    (INFOG(16)):              44
+    Total space in MBytes, IC factorization      (INFOG(17)):             162
+    Maximum estim. space in Mbytes, OOC facto.   (INFOG(26)):              22
+    Total space in MBytes,  OOC factorization    (INFOG(27)):              79
+
+ Elapsed time in analysis driver=       0.0156
+
+
+****** FACTORIZATION STEP ********
+
+ GLOBAL STATISTICS PRIOR NUMERICAL FACTORIZATION ...
+ Number of working processes                =               4
+ ICNTL(22) Out-of-core option               =               0
+ ICNTL(35) BLR activation (eff. choice)     =               0
+ ICNTL(37) BLR CB compression (eff. choice) =               0
+ ICNTL(49) Compact workarray S (end facto.) =               0
+ ICNTL(14) Memory relaxation                =              50
+ INFOG(3) Real space for factors (estimated)=         7865604
+ INFOG(4) Integer space for factors (estim.)=          714109
+ Maximum frontal size (estimated)           =             720
+ Number of nodes in the tree                =            4420
+ ICNTL(23) Memory allowed (value on host)   =               0
+           Sum over all procs               =               0
+ Memory provided by user, sum of LWK_USER   =               0
+ Effective threshold for pivoting, CNTL(1)  =      0.0000D+00
+ Average Effective size of S     (based on INFO(39))=              3575884
+ Elapsed time to reformat/distribute matrix =      0.0020
+
+
+ Allocated buffers
+ ------------------
+ Size of reception buffer in bytes ...... =      1326672
+ Size of async. emission buffer (bytes).. =      2666610
+ Small emission buffer (bytes) .......... =          400
+ ** Memory allocated, max in Mbytes             (INFOG(18)):          52
+
+ ** Memory allocated, total in Mbytes           (INFOG(19)):         170
+ ** Memory effectively used, max in  Mbytes     (INFOG(21)):          40
+ ** Memory effectively used, total in Mbytes    (INFOG(22)):         127
+
+ Elapsed time for factorization                     =      0.0337
+
+Leaving factorization with ...
+ RINFOG (2) Operations in node assembly             = 1.019D+07
+ ------ (3) Operations in node elimination          = 1.385D+09
+ ICNTL  (8) Scaling effectively used                =               0
+ INFOG  (9) Real space for factors                  =         7866878
+ INFOG (10) Integer space for factors               =          713216
+ INFOG (11) Maximum front size                      =             720
+ INFOG (29) Number of entries in factors            =         7015331
+ INFOG (12) Number of negative pivots               =               0
+ RINFOG(19) Smallest pivot WITH perturbed pivots    = 2.574D+00
+ RINFOG(20) Smallest pivot WITHOUT perturbed pivots = 2.574D+00
+ RINFOG(21) Largest pivot in absolute value         = 7.504D+12
+ INFOG (24) Effective value of ICNTL(12)            =               1
+ INFOG (14) Number of memory compress               =               0
+
+ Elapsed time in factorization driver               =      0.0358
+
+
+ ****** SOLVE & CHECK STEP ********
+
+ GLOBAL STATISTICS PRIOR SOLVE PHASE ...........
+ Number of right-hand-sides                    =           1
+ Blocking factor for multiple rhs              =           1
+ ICNTL (9)                                     =           1
+  --- (10)                                     =           0
+  --- (11)                                     =           0
+  --- (20)                                     =           0
+  --- (21)                                     =           0
+  --- (30)                                     =           0
+  --- (35)                                     =           0
+  --- (48) (effective)                         =           0
+ ** Rank of processor needing largest memory in solve     :         2
+ ** Space in MBYTES used by this processor for solve      :        37
+ ** Avg. Space in MBYTES per working proc during solve    :        33
+
+ Leaving solve with ...
+ Time to build/scatter RHS        =       0.000397
+ Time in solution step (fwd/bwd)  =       0.004717
+  .. Time in forward (fwd) step   =          0.002303
+  .. Time in backward (bwd) step  =          0.002410
+ Time to gather solution(cent.sol)=       0.000437
+ Time for distributed solution    =       0.000000
+
+ Elapsed time in solve driver=       0.0058

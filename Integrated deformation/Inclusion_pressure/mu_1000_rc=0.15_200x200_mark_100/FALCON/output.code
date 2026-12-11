@@ -1,0 +1,800 @@
+ ****************************************************************************************
+ ------------------------------------- START PROGRAM ------------------------------------
+ ****************************************************************************************
+ 
+ Creating grid vectors and file...
+ - Width of the domain (km):   0.001
+ - Height of the domain (km):   0.001
+ - Total nodes:   40401
+ - Total elements:   40000
+ 
+ Creating markers vectors and file...
+ - Total number of markers:      4000000
+ - Initial markers: 4000000
+ - Initial properties:
+   - Calculation time (s):  0.520    
+ 
+ 
+ ****************************************************************************************
+ 
+ Iteration:     1
+ - Time step (Ma):   0.000000
+ - Total time (Ma):   0.000000
+ - Markers: 4000000
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.730    
+   - Total CPU time (s):   2.92    
+ 
+ - Writing Markers file...
+   - Writing time (s):  0.161    
+ 
+ - Writing Solution files...
+           0
+   - Writing time (s):  0.604    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.60    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     2
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.005000
+ - Markers: 4003652
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.701    
+   - Total CPU time (s):   2.80    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     3
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.010000
+ - Markers: 4009227
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.700    
+   - Total CPU time (s):   2.80    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     4
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.015000
+ - Markers: 4014400
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.700    
+   - Total CPU time (s):   2.80    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.47    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     5
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.020000
+ - Markers: 4021159
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.697    
+   - Total CPU time (s):   2.79    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.53    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     6
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.025000
+ - Markers: 4028100
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.697    
+   - Total CPU time (s):   2.79    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     7
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.030000
+ - Markers: 4034706
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.699    
+   - Total CPU time (s):   2.80    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     8
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.035000
+ - Markers: 4042187
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.700    
+   - Total CPU time (s):   2.80    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     9
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.040000
+ - Markers: 4050526
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.701    
+   - Total CPU time (s):   2.80    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    10
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.045000
+ - Markers: 4057053
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.702    
+   - Total CPU time (s):   2.81    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    11
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.050000
+ - Markers: 4064213
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.702    
+   - Total CPU time (s):   2.81    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    12
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.055000
+ - Markers: 4071249
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.706    
+   - Total CPU time (s):   2.82    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    13
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.060000
+ - Markers: 4077591
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.705    
+   - Total CPU time (s):   2.82    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.47    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    14
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.065000
+ - Markers: 4084238
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.704    
+   - Total CPU time (s):   2.82    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    15
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.070000
+ - Markers: 4089788
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.727    
+   - Total CPU time (s):   2.91    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    16
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.075000
+ - Markers: 4095072
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.710    
+   - Total CPU time (s):   2.84    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.47    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    17
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.080000
+ - Markers: 4100085
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.716    
+   - Total CPU time (s):   2.86    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    18
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.085000
+ - Markers: 4105093
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.711    
+   - Total CPU time (s):   2.84    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.47    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    19
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.090000
+ - Markers: 4109566
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.711    
+   - Total CPU time (s):   2.84    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    20
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.095000
+ - Markers: 4113865
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.713    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.46    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    21
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.100000
+ - Markers: 4118076
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.710    
+   - Total CPU time (s):   2.84    
+ 
+ - Writing Markers file...
+   - Writing time (s):  0.148    
+ 
+ - Writing Solution files...
+           1
+   - Writing time (s):  0.602    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.47    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    22
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.105000
+ - Markers: 4122126
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.713    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    23
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.110000
+ - Markers: 4125862
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.712    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.47    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    24
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.115000
+ - Markers: 4129533
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.713    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.46    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    25
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.120000
+ - Markers: 4132990
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.714    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    26
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.125000
+ - Markers: 4136318
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.711    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.46    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    27
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.130000
+ - Markers: 4139739
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.711    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    28
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.135000
+ - Markers: 4142718
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.712    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    29
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.140000
+ - Markers: 4145760
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.716    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    30
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.145000
+ - Markers: 4148644
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.713    
+   - Total CPU time (s):   2.85    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    31
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.150000
+ - Markers: 4151368
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.719    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    32
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.155000
+ - Markers: 4154232
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.721    
+   - Total CPU time (s):   2.89    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    33
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.160000
+ - Markers: 4156871
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.720    
+   - Total CPU time (s):   2.88    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    34
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.165000
+ - Markers: 4159531
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.717    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.51    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    35
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.170000
+ - Markers: 4161861
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.717    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    36
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.175000
+ - Markers: 4164209
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.719    
+   - Total CPU time (s):   2.88    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.49    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    37
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.180000
+ - Markers: 4166584
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.718    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.48    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    38
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.185000
+ - Markers: 4168779
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.715    
+   - Total CPU time (s):   2.86    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.51    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    39
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.190000
+ - Markers: 4170906
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.717    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.51    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    40
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.195000
+ - Markers: 4173047
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.717    
+   - Total CPU time (s):   2.87    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.51    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    41
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.200000
+ - Markers: 4175422
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.715    
+   - Total CPU time (s):   2.86    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   1.50    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:    42
+ - Time step (Ma):   0.000000
+ - Total time (Ma):   0.200000
+ - Markers: 4177516
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):  0.719    
+   - Total CPU time (s):   2.88    
+ 
+ - Writing Markers file...
+   - Writing time (s):  0.139    
+ 
+ - Writing Solution files...
+           2
+   - Writing time (s):  0.591    
+ 
+ 
+ ****************************************************************************************
+ 
+ Simulation ended, well done!
+ Just one more minute to create final files...
+ Done!
+ 
+ ****************************************************************************************
+ ----------------------------------- HAVE A NICE DAY!! ----------------------------------
+ ****************************************************************************************
+ 

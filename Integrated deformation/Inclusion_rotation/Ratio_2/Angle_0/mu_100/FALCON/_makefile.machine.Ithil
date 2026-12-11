@@ -1,0 +1,27 @@
+topdir = /home/vundar/Documenti
+dir_mumps = MUMPS_5.7.1
+dir_world = world_builder/GeodynamicWorldBuilder-WorldBuilder-v0.4.0-340-g22227a4/GeodynamicWorldBuilder-WorldBuilder-22227a4
+
+MUMPS    = $(topdir)/$(dir_mumps)/lib
+PORD     = $(topdir)/$(dir_mumps)/PORD/lib
+MUMPS3   = $(topdir)/$(dir_mumps)/include
+METIS	 = /usr/lib
+SCALAPACK	 = /usr/lib/x86_64-linux-gnu
+FAST     = /usr/local/lib
+WORLD    = $(topdir)/$(dir_world)/build
+
+LIBS = \
+-L$(MUMPS) -ldmumps -lmumps_common \
+-L$(PORD) -lpord \
+-L$(METIS) -lparmetis -lmetis \
+/usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0 \
+-L$(SCALAPACK) -lscalapack-openmpi -lpthread \
+-L/usr/lib/x86_64-linux-gnu/libmkl_blacs_openmpi_ilp64.so \
+-L$(FAST) -lfastscapelib_fortran \
+-L$(WORLD)/lib/ -Wl,--whole-archive -lWorldBuilder -Wl,--no-whole-archive -lstdc++ \
+-lnetcdff -lnetcdf -lcurl
+
+INCLUDE = \
+-I$(MUMPS3) \
+-I$(WORLD)/mod/ \
+-I/usr/include

@@ -1,0 +1,69 @@
+ ****************************************************************************************
+ ------------------------------------- START PROGRAM ------------------------------------
+ ****************************************************************************************
+ 
+ Creating grid vectors and file...
+ - Width of the domain (km):   0.001
+ - Height of the domain (km):   0.001
+ - Total nodes:   40401
+ - Total elements:   40000
+ 
+ Creating markers vectors and file...
+ - Total number of markers:     16000000
+ - Initial markers:16000000
+ - Initial properties:
+   - Calculation time (s):   2.06    
+ 
+ 
+ ****************************************************************************************
+ 
+ Iteration:     1
+ - Time step (Ma):   0.000000
+ - Total time (Ma):   0.000000
+ - Markers:16000000
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):   1.93    
+   - Total CPU time (s):   7.73    
+ 
+ - Writing Markers file...
+   - Writing time (s):  0.610    
+ 
+ - Writing Solution files...
+           0
+   - Writing time (s):   1.06    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   8.77    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     2
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.005000
+ - Markers:16010076
+ 
+ - Momentum solution:
+   Facticulating...
+   Done!
+   - Calculation time (s):   1.95    
+   - Total CPU time (s):   7.78    
+ 
+ - Markers advection and new composition:
+   - Calculation time (s):   12.8    
+ 
+ ****************************************************************************************
+ 
+ ****************************************************************************************
+ 
+ Iteration:     3
+ - Time step (Ma):   0.005000
+ - Total time (Ma):   0.010000
+ - Markers:16024906
+ 
+ - Momentum solution:
+   Facticulating...
